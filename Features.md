@@ -4,8 +4,8 @@
 * Users cannot create a new event or register an event without logging in.
 
 # 2. Events
-* A logged-in user can host/create an event
-* Event owners can edit and delete their own event
+* A logged-in user can host/create events.
+* Event owners can edit and delete their own events.
 
 # 3. Tickets/ Register
 * A logged-in user can register events they are interested in.
