@@ -1,8 +1,12 @@
 # 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
-* Users can use a demo login.
-* Users cannot see or use any features without logging in.
-* Logged in users are directed to a page displaying all the photos in the database.
-* Logged out users are directed to the splash page.
+* Users can use a demo user to login and use all features.
+* Users cannot create a new event or register an event without logging in.
+
 # 2. Events
-# 3. Tickets
+* A logged-in user can host/create an event
+* Event owners can edit and delete their own event
+
+# 3. Tickets/ Register
+* A logged-in user can register events they are interested in.
+* A logged-in user can cancel the registration.
