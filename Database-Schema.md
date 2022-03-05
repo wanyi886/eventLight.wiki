@@ -1,1 +1,1 @@
-![data schema](https://dbdiagram.io/d/61df71b74c9a8944ec91e1cc)
+![](https://drive.google.com/file/d/1vkTWGyN7KYNH1ivMs2Od8ceiNufBbmB_/view?usp=sharing)
